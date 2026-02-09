@@ -1,0 +1,36 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset / large data files (exclude raw data)
+data/*.csv
+data/*.json
+data/*.h5
+
+# Local setup scripts
+*.bat
+setup_env.bat
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Duplicate git folder
+Fake-Job-Detection-Model.git/
