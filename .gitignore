@@ -34,3 +34,31 @@ Thumbs.db
 
 # Duplicate git folder
 Fake-Job-Detection-Model.git/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Python environment files
+.Python
+.env
+.env.*
+
+# Test and coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Generated or built artifacts
+*.log
+*.sqlite3
+*.db
+
+# Model/runtime artifacts
+models/*.pkl
+models/distilbert_fake_job_model/
+
+# Optional generated reports
+eda_reports/
